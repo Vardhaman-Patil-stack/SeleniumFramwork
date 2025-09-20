@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name="Open Cart Regression Suite" verbose="5" thread-count="4" parallel="tests">
+
+    <test name="Login Page Test chrome">
+    <parameter name="browser" value="chrome"></parameter>
+        <classes>
+        
+            <class name="com.qa.opencartTest.LoginPageTest" />
+        </classes>
+    </test>
+
+    <test name="Accounts Page Test Firefox">
+    <parameter name="browser" value="firefox"></parameter>
+        <classes>
+            <class name="com.qa.opencartTest.AccountLoginPageTest" />
+        </classes>
+    </test>
+
+   <!-- <test name="Search Result Test">
+    <parameter name="browser" value="edge"></parameter>
+        <classes>
+            <class name="com.qa.opencartTest.SearchResultTest" />
+        </classes>
+    </test>
+
+    <test name="ProductInfo Page Test">
+    <parameter name="browser" value="chrome"></parameter>
+        <classes>
+            <class name="com.qa.opencartTest.ProductInfoPageTest" />
+        </classes>
+    </test>
+    
+    <test name="Reg Page Test">
+    <parameter name="browser" value="chrome"></parameter>
+        <classes>
+            <class name="com.qa.opencartTest.RegistrationPageTest" />
+        </classes>
+    </test>
+    -->
+    
+
+</suite>
